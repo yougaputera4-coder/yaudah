@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chatbot REMAS</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="chat-container">
+    <!-- Header Chatbot -->
+    <div class="chat-header">
+        <div class="header-info">
+            <div class="bot-avatar">
+                <i class="fa-solid fa-mosque"></i>
+            </div>
+            <div class="header-text">
+                <h2>REMAS Bot</h2>
+                <p id="datetime-display">Memuat waktu...</p>
+            </div>
+        </div>
+        <button id="theme-toggle" class="theme-btn" title="Ganti Tema">
+            <i class="fa-solid fa-moon"></i>
+        </button>
+    </div>
+
+    <!-- Area Pesan -->
+    <div class="chat-box" id="chat-box">
+        <!-- Pesan akan muncul di sini -->
+    </div>
+
+    <!-- Area Quick Replies / Tombol Cepat -->
+    <div class="quick-replies" id="quick-replies">
+        <button class="qr-btn" onclick="sendQuickReply('Info Kegiatan')">Info Kegiatan</button>
+        <button class="qr-btn" onclick="sendQuickReply('Kontak Pengurus')">Kontak Pengurus</button>
+        <button class="qr-btn" onclick="sendQuickReply('Donasi')">Donasi</button>
+    </div>
+
+    <!-- Area Input Pesan -->
+    <div class="chat-input-area">
+        <input type="text" id="user-input" placeholder="Ketik pesan Anda di sini..." autocomplete="off">
+        <button id="send-btn" title="Kirim">
+            <i class="fa-solid fa-paper-plane"></i>
+        </button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
